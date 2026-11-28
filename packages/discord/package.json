@@ -61,7 +61,8 @@
     "plan:role-phase": "tsx src/migration/runRolePhasePlan.ts",
     "test:role-phase-plan": "tsx src/migration/testRolePhasePlan.ts",
     "test:role-phase-execution-contract": "tsx src/migration/testRolePhaseExecutionContract.ts",
-    "test:role-phase-real-transport-boundary": "tsx src/migration/testRolePhaseRealTransportBoundary.ts"
+    "test:role-phase-real-transport-boundary": "tsx src/migration/testRolePhaseRealTransportBoundary.ts",
+    "test:discordjs-role-phase-gateway": "tsx src/migration/testDiscordJsRolePhaseRoleGateway.ts"
   },
   "dependencies": {
     "@the-clock/core": "0.1.0",
