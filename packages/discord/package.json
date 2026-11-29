@@ -64,7 +64,8 @@
     "test:role-phase-real-transport-boundary": "tsx src/migration/testRolePhaseRealTransportBoundary.ts",
     "test:discordjs-role-phase-gateway": "tsx src/migration/testDiscordJsRolePhaseRoleGateway.ts",
     "test:role-phase-single-operation-transport": "tsx src/migration/testSingleUseRolePhaseTransport.ts",
-    "test:role-phase-real-composition-disabled": "tsx src/migration/testRolePhaseRealCompositionBuildDisabled.ts"
+    "test:role-phase-real-composition-disabled": "tsx src/migration/testRolePhaseRealCompositionBuildDisabled.ts",
+    "test:role-phase-action-time-authorization": "tsx src/migration/testRolePhaseActionTimeAuthorization.ts"
   },
   "dependencies": {
     "@the-clock/core": "0.1.0",
