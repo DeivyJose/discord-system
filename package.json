@@ -71,7 +71,8 @@
     "test:discord-role-phase-execution-contract": "npm run test:role-phase-execution-contract --workspace=@the-clock/discord",
     "test:discord-role-phase-real-transport-boundary": "npm run test:role-phase-real-transport-boundary --workspace=@the-clock/discord",
     "test:discord-role-phase-gateway": "npm run test:discordjs-role-phase-gateway --workspace=@the-clock/discord",
-    "test:discord-role-phase-single-operation-transport": "npm run test:role-phase-single-operation-transport --workspace=@the-clock/discord"
+    "test:discord-role-phase-single-operation-transport": "npm run test:role-phase-single-operation-transport --workspace=@the-clock/discord",
+    "test:discord-role-phase-real-composition-disabled": "npm run test:role-phase-real-composition-disabled --workspace=@the-clock/discord"
   },
   "engines": {
     "node": ">=22.0.0",
