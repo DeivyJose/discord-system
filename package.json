@@ -79,7 +79,8 @@
     "test:discord-role-phase-durable-single-operation-authorization": "npm run test:role-phase-durable-single-operation-authorization --workspace=@the-clock/discord",
     "test:discord-role-phase-durable-action-time-binding": "npm run test:role-phase-durable-action-time-binding --workspace=@the-clock/discord",
     "test:discord-role-phase-live-authorization-package": "npm run test:role-phase-live-authorization-package --workspace=@the-clock/discord",
-    "test:discord-role-phase-one-shot-real-runner-skeleton": "npm run test:role-phase-one-shot-real-runner-skeleton --workspace=@the-clock/discord"
+    "test:discord-role-phase-one-shot-real-runner-skeleton": "npm run test:role-phase-one-shot-real-runner-skeleton --workspace=@the-clock/discord",
+    "test:discord-role-phase-one-shot-real-runner-composition-disabled": "npm run test:role-phase-one-shot-real-runner-composition-disabled --workspace=@the-clock/discord"
   },
   "engines": {
     "node": ">=22.0.0",

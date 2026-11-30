@@ -71,7 +71,8 @@
     "test:role-phase-durable-single-operation-authorization": "tsx src/migration/testRolePhaseDurableSingleOperationAuthorization.ts",
     "test:role-phase-durable-action-time-binding": "tsx src/migration/testRolePhaseDurableActionTimeBinding.ts",
     "test:role-phase-live-authorization-package": "tsx src/migration/testRolePhaseLiveAuthorizationPackage.ts",
-    "test:role-phase-one-shot-real-runner-skeleton": "tsx src/migration/testRolePhaseOneShotRealRunnerSkeleton.ts"
+    "test:role-phase-one-shot-real-runner-skeleton": "tsx src/migration/testRolePhaseOneShotRealRunnerSkeleton.ts",
+    "test:role-phase-one-shot-real-runner-composition-disabled": "tsx src/migration/testRolePhaseOneShotRealRunnerCompositionBuildDisabled.ts"
   },
   "dependencies": {
     "@the-clock/core": "0.1.0",
