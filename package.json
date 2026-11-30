@@ -76,7 +76,8 @@
     "test:discord-role-phase-action-time-authorization": "npm run test:role-phase-action-time-authorization --workspace=@the-clock/discord",
     "test:discord-role-phase-action-time-orchestrator": "npm run test:role-phase-action-time-orchestrator --workspace=@the-clock/discord",
     "test:discord-role-phase-action-time-real-composition-disabled": "npm run test:role-phase-action-time-real-composition-disabled --workspace=@the-clock/discord",
-    "test:discord-role-phase-durable-single-operation-authorization": "npm run test:role-phase-durable-single-operation-authorization --workspace=@the-clock/discord"
+    "test:discord-role-phase-durable-single-operation-authorization": "npm run test:role-phase-durable-single-operation-authorization --workspace=@the-clock/discord",
+    "test:discord-role-phase-durable-action-time-binding": "npm run test:role-phase-durable-action-time-binding --workspace=@the-clock/discord"
   },
   "engines": {
     "node": ">=22.0.0",

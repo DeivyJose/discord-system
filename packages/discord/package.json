@@ -68,7 +68,8 @@
     "test:role-phase-action-time-authorization": "tsx src/migration/testRolePhaseActionTimeAuthorization.ts",
     "test:role-phase-action-time-orchestrator": "tsx src/migration/testRolePhaseActionTimeOrchestrator.ts",
     "test:role-phase-action-time-real-composition-disabled": "tsx src/migration/testRolePhaseActionTimeRealCompositionBuildDisabled.ts",
-    "test:role-phase-durable-single-operation-authorization": "tsx src/migration/testRolePhaseDurableSingleOperationAuthorization.ts"
+    "test:role-phase-durable-single-operation-authorization": "tsx src/migration/testRolePhaseDurableSingleOperationAuthorization.ts",
+    "test:role-phase-durable-action-time-binding": "tsx src/migration/testRolePhaseDurableActionTimeBinding.ts"
   },
   "dependencies": {
     "@the-clock/core": "0.1.0",
