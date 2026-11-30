@@ -116,6 +116,9 @@ export async function claimReceiptForExecutionSession(
 
   const claim:
     ExecutionSessionReceiptClaim = {
+    schemaVersion:
+      3,
+
     claimed:
       true,
 
@@ -161,11 +164,7 @@ export async function claimReceiptForExecutionSession(
 
     await handle.writeFile(
       JSON.stringify(
-        {
-          schemaVersion: 3,
-
-          ...claim,
-        },
+        claim,
         null,
         2,
       ) + '\n',

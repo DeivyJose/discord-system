@@ -124,6 +124,8 @@ export interface ExecutionSessionEnvelopeBinding {
 }
 
 export interface ExecutionSessionReceiptClaim {
+  schemaVersion: 3;
+
   claimed: true;
 
   receiptId: string;
