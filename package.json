@@ -81,7 +81,8 @@
     "test:discord-role-phase-live-authorization-package": "npm run test:role-phase-live-authorization-package --workspace=@the-clock/discord",
     "test:discord-role-phase-one-shot-real-runner-skeleton": "npm run test:role-phase-one-shot-real-runner-skeleton --workspace=@the-clock/discord",
     "test:discord-role-phase-one-shot-real-runner-composition-disabled": "npm run test:role-phase-one-shot-real-runner-composition-disabled --workspace=@the-clock/discord",
-    "test:discord-role-phase-durable-real-run-attempt-claim": "npm run test:role-phase-durable-real-run-attempt-claim --workspace=@the-clock/discord"
+    "test:discord-role-phase-durable-real-run-attempt-claim": "npm run test:role-phase-durable-real-run-attempt-claim --workspace=@the-clock/discord",
+    "test:discord-role-phase-real-run-attempt-binding-disabled": "npm run test:role-phase-real-run-attempt-binding-disabled --workspace=@the-clock/discord"
   },
   "engines": {
     "node": ">=22.0.0",
