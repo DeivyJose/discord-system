@@ -166,6 +166,12 @@ export class BuildDisabledRolePhaseOneShotRealRunnerComposition {
         liveTransportConstructed:
           false,
 
+        realRunAttemptClaimAcquired:
+          false,
+
+        postAuthorizationAttemptTransportConstructed:
+          false,
+
         mutationCalls:
           0,
 
@@ -331,6 +337,12 @@ export class BuildDisabledRolePhaseOneShotRealRunnerComposition {
         liveTransportConstructed:
           false,
 
+        realRunAttemptClaimAcquired:
+          false,
+
+        postAuthorizationAttemptTransportConstructed:
+          false,
+
         mutationCalls:
           0,
 
@@ -443,6 +455,12 @@ export class BuildDisabledRolePhaseOneShotRealRunnerComposition {
         false,
 
       liveTransportConstructed:
+        false,
+
+      realRunAttemptClaimAcquired:
+        false,
+
+      postAuthorizationAttemptTransportConstructed:
         false,
 
       mutationCalls:

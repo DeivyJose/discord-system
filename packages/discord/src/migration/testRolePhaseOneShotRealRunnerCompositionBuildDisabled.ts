@@ -320,6 +320,12 @@ function allFalseCapabilities(
     liveTransportConstructed:
       false;
 
+    realRunAttemptClaimAcquired:
+      false;
+
+    postAuthorizationAttemptTransportConstructed:
+      false;
+
     mutationCalls:
       0;
 
@@ -346,6 +352,10 @@ function allFalseCapabilities(
     value.realGuildAccepted ===
       false &&
     value.liveTransportConstructed ===
+      false &&
+    value.realRunAttemptClaimAcquired ===
+      false &&
+    value.postAuthorizationAttemptTransportConstructed ===
       false &&
     value.mutationCalls ===
       0 &&
@@ -785,6 +795,10 @@ try {
         false &&
       operationResult.liveTransportConstructed ===
         false &&
+      operationResult.realRunAttemptClaimAcquired ===
+        false &&
+      operationResult.postAuthorizationAttemptTransportConstructed ===
+        false &&
       operationResult.mutationCalls ===
         0;
 
@@ -902,6 +916,14 @@ try {
 
   console.log(
     'LIVE TRANSPORT CONSTRUCTED: NO',
+  );
+
+  console.log(
+    'REAL-RUN ATTEMPT CLAIM ACQUIRED: NO',
+  );
+
+  console.log(
+    'POST-AUTHORIZATION ATTEMPT TRANSPORT CONSTRUCTED: NO',
   );
 
   console.log(

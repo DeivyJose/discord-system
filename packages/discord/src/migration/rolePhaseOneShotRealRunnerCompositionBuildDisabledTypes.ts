@@ -61,6 +61,10 @@ export interface BuildDisabledRolePhaseOneShotRunnerCompositionResult {
 
   liveTransportConstructed: false;
 
+  realRunAttemptClaimAcquired: false;
+
+  postAuthorizationAttemptTransportConstructed: false;
+
   mutationCalls: 0;
 
   mandatoryStop: true;
