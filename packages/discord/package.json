@@ -76,7 +76,8 @@
     "test:role-phase-durable-real-run-attempt-claim": "tsx src/migration/testRolePhaseDurableRealRunAttemptClaim.ts",
     "test:role-phase-real-run-attempt-binding-disabled": "tsx src/migration/testRolePhaseRealRunAttemptBindingBuildDisabled.ts",
     "test:role-phase-live-readonly-preflight": "tsx src/migration/testRolePhaseLiveReadOnlyPreflight.ts",
-    "probe:role-phase-readonly-live": "node --env-file=../../.env --import tsx src/migration/probeLiveRolePhaseReadOnlyPreflight.ts"
+    "probe:role-phase-readonly-live": "node --env-file=../../.env --import tsx src/migration/probeLiveRolePhaseReadOnlyPreflight.ts",
+    "test:role-phase-post-authorization-attempt-transport": "tsx src/migration/testRolePhasePostAuthorizationAttemptTransport.ts"
   },
   "dependencies": {
     "@the-clock/core": "0.1.0",
